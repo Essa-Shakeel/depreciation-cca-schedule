@@ -1,0 +1,14 @@
+{
+  "name": "depreciation-cca-schedule",
+  "version": "1.0.0",
+  "description": "Straight-line, declining balance, sum-of-years and Canadian CCA schedules in one tool.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/depreciation-cca-schedule/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

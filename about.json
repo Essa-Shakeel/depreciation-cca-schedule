@@ -1,0 +1,12 @@
+{
+  "features": [
+    "Straight-line, declining balance, double-declining, sum-of-years-digits and units of production",
+    "Declining balance switches to straight-line once that gives a higher expense",
+    "Canadian CCA pool with class rate and half-year rule toggle",
+    "Additions by year for the CCA pool, with opening UCC, claim and closing UCC each year",
+    "Year-by-year schedule table and bar chart of the expense",
+    "Salvage value is never depreciated below"
+  ],
+  "how": "Straight-line is `(cost - salvage) / life`. Declining balance takes `book value x rate` or straight-line on the remaining value, whichever is larger. CCA claims `rate x (opening UCC + additions x 0.5)` with the half-year rule on, and closing UCC is `opening UCC + additions - claim`.",
+  "topics": ["depreciation", "cca", "capital-cost-allowance", "accounting"]
+}
